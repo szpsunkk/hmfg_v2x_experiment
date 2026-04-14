@@ -1,0 +1,4 @@
+# HMFG V2X experiments (see c.md / hmfg_v2x_experiment/)
+numpy>=1.20
+scipy>=1.7
+matplotlib>=3.5
